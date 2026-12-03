@@ -443,7 +443,7 @@ Please open a PR with as much detail as possible about what you're trying to ach
 
 ## Credits
 
--   [Chris Mellor](https://github.com/cjmellor)
+-   [Chris Mellor](https://mellor.pizza/?utm_source=github&utm_medium=readme&utm_campaign=approval), a freelance Laravel and PHP developer ([GitHub](https://github.com/cjmellor))
 
 ## License
 
